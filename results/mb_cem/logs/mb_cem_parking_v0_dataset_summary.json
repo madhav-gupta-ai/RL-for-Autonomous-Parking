@@ -1,0 +1,12 @@
+{
+  "dataset_size": 10000,
+  "state_shape": [
+    6
+  ],
+  "action_shape": [
+    2
+  ],
+  "next_state_shape": [
+    6
+  ]
+}

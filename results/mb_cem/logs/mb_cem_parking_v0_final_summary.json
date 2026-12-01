@@ -1,0 +1,11 @@
+{
+  "algorithm": "MBRL + CEM",
+  "overall_success_rate": 0.35333332419395447,
+  "mean_reward": -18.08799171447754,
+  "std_reward": 6.830051422119141,
+  "best_episode_reward": -4.444569110870361,
+  "worst_episode_reward": -32.02045822143555,
+  "mean_episode_length": 71.41999816894531,
+  "best_eval_mean_reward": -14.118942260742188,
+  "first_100_success_epoch": null
+}

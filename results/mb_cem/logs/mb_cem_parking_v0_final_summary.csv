@@ -1,0 +1,2 @@
+algorithm,overall_success_rate,mean_reward,std_reward,best_episode_reward,worst_episode_reward,mean_episode_length,best_eval_mean_reward,first_100_success_epoch
+MBRL + CEM,0.35333332419395447,-18.08799171447754,6.830051422119141,-4.444569110870361,-32.02045822143555,71.41999816894531,-14.118942260742188,
