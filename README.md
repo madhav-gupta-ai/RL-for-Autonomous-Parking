@@ -4,7 +4,7 @@
 
 A car starts at a random position in a parking lot and has to drive into a randomly chosen spot, ending with the right heading, by controlling acceleration and steering. This project trains six kinds of agent on that task: a learned dynamics model with Cross-Entropy Method planning, three value-based DQN variants on a discretised action grid, DDPG, and three goal-conditioned actor-critic agents trained with Hindsight Experience Replay (DDPG, SAC and TQC). Each agent is then evaluated on parking success rate and episode reward. Built by Matthieu El Rassi, Madhav Gupta, Taline Ouayjan and Mila Popovic.
 
-Course project for **CSC_52081 Reinforcement Learning and Autonomous Agents (2026)** at **École Polytechnique, Palaiseau**, taught by **Professor Jesse Read**. 
+Course project for **CSC_52081 Reinforcement Learning and Autonomous Agents (2026)** at **École Polytechnique, Paris**, taught by **Professor Jesse Read**. 
 Full project report included and available at [report/report.pdf](report/report.pdf), with the slides at [report/presentation.pdf](report/presentation.pdf).
 
 ## How it works
